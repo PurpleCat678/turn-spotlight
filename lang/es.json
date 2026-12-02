@@ -1,0 +1,10 @@
+{
+  "TURNSPOTLIGHT.Settings.Enabled.Name": "Animar tokens en su turno",
+  "TURNSPOTLIGHT.Settings.Enabled.Hint": "Muestra la imagen animada del token que tiene el turno. Es un ajuste de cada jugador.",
+  "TURNSPOTLIGHT.Settings.PauseVideo.Name": "Pausar tokens de video fuera de su turno",
+  "TURNSPOTLIGHT.Settings.PauseVideo.Hint": "Los tokens cuya imagen normal es un video (.webm/.mp4) se quedan congelados en el primer cuadro y solo se reproducen durante su turno.",
+  "TURNSPOTLIGHT.Settings.PanToToken.Name": "Centrar cámara en el token activo",
+  "TURNSPOTLIGHT.Settings.PanToToken.Hint": "Mueve tu cámara al token cuyo turno acaba de empezar.",
+  "TURNSPOTLIGHT.Config.Label": "Imagen animada (en su turno)",
+  "TURNSPOTLIGHT.Config.Hint": "Turn Spotlight: imagen en loop que se muestra solo durante el turno de combate de este token. Usa .webm (los GIF no se animan en Foundry). Funciona mejor si mide lo mismo que la imagen normal."
+}

@@ -1,0 +1,10 @@
+{
+  "TURNSPOTLIGHT.Settings.Enabled.Name": "Animate tokens on their turn",
+  "TURNSPOTLIGHT.Settings.Enabled.Hint": "Show the animated image of the token whose turn it is. This is a per-player setting.",
+  "TURNSPOTLIGHT.Settings.PauseVideo.Name": "Pause video tokens outside their turn",
+  "TURNSPOTLIGHT.Settings.PauseVideo.Hint": "Tokens whose normal image is a video (.webm/.mp4) stay frozen on their first frame and only play during their turn.",
+  "TURNSPOTLIGHT.Settings.PanToToken.Name": "Pan to active token",
+  "TURNSPOTLIGHT.Settings.PanToToken.Hint": "Move your camera to the token whose turn just started.",
+  "TURNSPOTLIGHT.Config.Label": "Animated image (on its turn)",
+  "TURNSPOTLIGHT.Config.Hint": "Turn Spotlight: looping image shown only during this token's combat turn. Use .webm (GIFs don't animate in Foundry). Same size as the normal image works best."
+}
