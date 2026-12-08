@@ -46,8 +46,6 @@ Forge installs custom modules from a **manifest URL**, so the module needs to be
    into **Manifest URL**, and install.
 5. Launch the world and enable **Turn Spotlight** in **Manage Modules**.
 
-To ship an update, publish a new release (`v2.0.1`, …) and Foundry/Forge will detect it.
-
 ## Note on core turn markers
 
 Foundry v13+ also has a built-in combat turn marker (Combat Tracker settings). Turn Spotlight works alongside it; turn the core marker off if you only want the animated image.
