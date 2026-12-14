@@ -1,10 +1,10 @@
 # Turn Spotlight
 
-A Foundry VTT module (works on The Forge): when a combatant's turn starts, its token switches from a static image to an animated, looping one. When the turn ends, it goes back to the static image.
+A Foundry VTT module: when a combatant's turn starts, its token switches from a static image to an animated, looping one. When the turn ends, it goes back to the static image.
 
 Compatible with Foundry VTT v13 and v14. Purely client-side: nothing is written to the database when turns change.
 
-![A token switching to its animated portrait when its turn starts](docs/images/turn-change.gif)
+![A token switching to its animated portrait when its turn starts](images/turn-change.gif)
 
 ## Two ways to set up a token
 
@@ -23,7 +23,7 @@ Tips:
 - Export the animated file at the **same pixel size** as the static image so the token doesn't change size.
 - Option B: tokens that share the same video file (e.g. five identical goblins) share one video, so they all play together.
 
-![The "Animated image (on its turn)" field in the token's Appearance tab](docs/images/token-config.png)
+![The "Animated image (on its turn)" field in the token's Appearance tab](images/token-config.png)
 
 Macro alternative to the config field:
 ```js
@@ -41,7 +41,7 @@ game.modules.get("turn-spotlight").api.setAnimatedImage(token, "path/to/animated
 | Animation zoom | world | 1 |
 | Pan to active token | per player | off |
 
-![Turn Spotlight module settings](docs/images/settings.png)
+![Turn Spotlight module settings](images/settings.png)
 
 Hidden combatants are never revealed to players.
 
