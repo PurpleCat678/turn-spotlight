@@ -6,5 +6,17 @@
   "TURNSPOTLIGHT.Settings.PanToToken.Name": "Pan to active token",
   "TURNSPOTLIGHT.Settings.PanToToken.Hint": "Move your camera to the token whose turn just started.",
   "TURNSPOTLIGHT.Config.Label": "Animated image (on its turn)",
-  "TURNSPOTLIGHT.Config.Hint": "Turn Spotlight: looping image shown only during this token's combat turn. Use .webm (GIFs don't animate in Foundry). Same size as the normal image works best."
+  "TURNSPOTLIGHT.Config.Hint": "Turn Spotlight: looping image shown only during this token's combat turn. Use .webm (GIFs don't animate in Foundry). Same size as the normal image works best.",
+  "TURNSPOTLIGHT.Settings.Debug.Name": "Debug logging",
+  "TURNSPOTLIGHT.Settings.Debug.Hint": "Log what Turn Spotlight does to the browser console (F12).",
+  "TURNSPOTLIGHT.Settings.KeepFrame.Name": "Keep the token frame (Tokenizer)",
+  "TURNSPOTLIGHT.Settings.KeepFrame.Hint": "Show the animation cropped to a circle inside the static token's own frame ring, instead of replacing the whole image.",
+  "TURNSPOTLIGHT.Settings.FrameInner.Name": "Portrait size inside the frame",
+  "TURNSPOTLIGHT.Settings.FrameInner.Hint": "Radius of the animated circle, as a fraction of the token (0.8 fits the default Tokenizer frames). Raise it if you see the old portrait at the edge; lower it if the animation covers the ring.",
+  "TURNSPOTLIGHT.Settings.VideoZoom.Name": "Animation zoom",
+  "TURNSPOTLIGHT.Settings.VideoZoom.Hint": "Zoom into the animation inside the circle (1 = fit).",
+  "TURNSPOTLIGHT.Config.FrameLabel": "Frame (Turn Spotlight)",
+  "TURNSPOTLIGHT.Config.Inner": "Size",
+  "TURNSPOTLIGHT.Config.Zoom": "Zoom",
+  "TURNSPOTLIGHT.Config.FrameHint": "Optional, for this token only. Leave blank to use the module settings."
 }

@@ -6,5 +6,17 @@
   "TURNSPOTLIGHT.Settings.PanToToken.Name": "Centrar cámara en el token activo",
   "TURNSPOTLIGHT.Settings.PanToToken.Hint": "Mueve tu cámara al token cuyo turno acaba de empezar.",
   "TURNSPOTLIGHT.Config.Label": "Imagen animada (en su turno)",
-  "TURNSPOTLIGHT.Config.Hint": "Turn Spotlight: imagen en loop que se muestra solo durante el turno de combate de este token. Usa .webm (los GIF no se animan en Foundry). Funciona mejor si mide lo mismo que la imagen normal."
+  "TURNSPOTLIGHT.Config.Hint": "Turn Spotlight: imagen en loop que se muestra solo durante el turno de combate de este token. Usa .webm (los GIF no se animan en Foundry). Funciona mejor si mide lo mismo que la imagen normal.",
+  "TURNSPOTLIGHT.Settings.Debug.Name": "Registro de depuración",
+  "TURNSPOTLIGHT.Settings.Debug.Hint": "Muestra en la consola del navegador (F12) lo que hace Turn Spotlight.",
+  "TURNSPOTLIGHT.Settings.KeepFrame.Name": "Conservar el marco del token (Tokenizer)",
+  "TURNSPOTLIGHT.Settings.KeepFrame.Hint": "Muestra la animación recortada en círculo dentro del aro del token estático, en lugar de reemplazar toda la imagen.",
+  "TURNSPOTLIGHT.Settings.FrameInner.Name": "Tamaño del retrato dentro del marco",
+  "TURNSPOTLIGHT.Settings.FrameInner.Hint": "Radio del círculo animado como fracción del token (0.8 encaja con los marcos de Tokenizer). Súbelo si ves el retrato viejo en la orilla; bájalo si la animación tapa el aro.",
+  "TURNSPOTLIGHT.Settings.VideoZoom.Name": "Zoom de la animación",
+  "TURNSPOTLIGHT.Settings.VideoZoom.Hint": "Acerca la animación dentro del círculo (1 = ajustada).",
+  "TURNSPOTLIGHT.Config.FrameLabel": "Marco (Turn Spotlight)",
+  "TURNSPOTLIGHT.Config.Inner": "Tamaño",
+  "TURNSPOTLIGHT.Config.Zoom": "Zoom",
+  "TURNSPOTLIGHT.Config.FrameHint": "Opcional, solo para este token. Déjalo vacío para usar los ajustes del módulo."
 }

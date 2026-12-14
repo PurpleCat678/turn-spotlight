@@ -1,6 +1,6 @@
 # Turn Spotlight
 
-A Foundry VTT module: when a combatant's turn starts, its token switches from a static image to an animated, looping one. When the turn ends, it goes back to the static image.
+A Foundry VTT module (works on The Forge): when a combatant's turn starts, its token switches from a static image to an animated, looping one. When the turn ends, it goes back to the static image.
 
 Compatible with Foundry VTT v13 and v14. Purely client-side: nothing is written to the database when turns change.
 
